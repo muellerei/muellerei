@@ -9,7 +9,7 @@ merely loud right now.
 
 Programming is a puzzle and a craft at the same time: solve the problem,
 then make the code simpler than the problem was. I find a problem, I build
-a tool, lately in Python and TypeScript, on the command line and against
+a tool, lately in Python, TypeScript and Swift, on the command line and against
 whatever API is in the way.
 
 ### What I hold to
@@ -42,6 +42,13 @@ roadmap from GitLab epics and milestones. One way only: the board is a view,
 so it cannot drift from the tracker. Progress is a sum over the issue tree,
 which is the one thing a field mapping cannot do. TypeScript, two
 dependencies, one command for cron.
+
+**[wifinap](https://github.com/muellerei/wifinap)**: close the MacBook lid
+and Wi-Fi and Bluetooth go off and the sound is muted; open it and only what
+was on comes back. A closed Mac still wakes about every hour, and apps try
+to reach the network then. What was on goes to disk before anything is
+switched, so a crash loses nothing. Swift, no dependencies, no admin
+rights. Beta.
 
 ### Claude Code mods
 
